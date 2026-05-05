@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ui Test">
+  <test name ="Functinal test">
+    <classes>
+      <class name="testng.Groups"/>
+      <class name="testng.ui"/>
+      <class name="testng.assertion"/>
+    
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

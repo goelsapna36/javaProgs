@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ui Test]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Functinal test(failed)">
+    <classes>
+      <class name="testng.assertion">
+        <methods>
+          <include name="Testtitle"/>
+        </methods>
+      </class> <!-- testng.assertion -->
+    </classes>
+  </test> <!-- Functinal test(failed) -->
+</suite> <!-- Failed suite [ui Test] -->

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="launch url"
+           tests="4"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.031">
+  <properties />
+  
+  
+            <testcase name="reportTest4" time="0.004" classname="testng.ReportTest" />
+                <testcase name="reportTest2" time="0.003" classname="testng.ReportTest" />
+                <testcase name="reportTest1" time="0.021" classname="testng.ReportTest" />
+                <testcase name="reportTest3" time="0.003" classname="testng.ReportTest" />
+      
+</testsuite>
